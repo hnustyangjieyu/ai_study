@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# TensorFlow
+*.pb
+*.h5
+*.ckpt*
+
+# 数据文件
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.hdf5
+*.h5
+*.pkl
+*.pickle
+
+# 大文件
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# 模型检查点
+checkpoints/
+models/saved/
+*.bin
+*.safetensors
+
+# 日志文件
+*.log
+logs/
+runs/
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 数据目录（根据实际情况调整）
+01_数据准备/raw_data/
+01_数据准备/processed_data/
+03_训练脚本/checkpoints/
+04_评估测试/results/
+04_评估测试/visualizations/
+
